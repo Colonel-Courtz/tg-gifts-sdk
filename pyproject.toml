@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-gifts-sdk"
+version = "0.1.0"
+description = "Unified async Python SDK for Telegram Gifts marketplaces"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+  {name = "Colonel Courtz"}
+]
+keywords = ["telegram", "gifts", "ton", "async", "sdk", "tonnel", "portals", "fragment"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Framework :: AsyncIO",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "curl_cffi>=0.7",
+  "httpx>=0.24",
+  "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7",
+  "pytest-asyncio>=0.21",
+  "pytest-cov>=4",
+  "ruff>=0.5",
+  "mypy>=1.8",
+  "hypothesis>=6",
+]
+docs = [
+  "mkdocs-material>=9",
+  "mkdocstrings[python]>=0.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/Colonel-Courtz/tg-gifts-sdk"
+Repository = "https://github.com/Colonel-Courtz/tg-gifts-sdk"
+Issues = "https://github.com/Colonel-Courtz/tg-gifts-sdk/issues"
+Bounty = "https://github.com/ton-society/grants-and-bounties/issues/1229"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tg_gifts_sdk = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["ASYNC", "B", "C4", "E", "F", "I", "SIM", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+packages = ["tg_gifts_sdk"]
+warn_unreachable = true

@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "slug": "fragment-1",
+      "title": "Plush Pepe",
+      "amount": {"currency": "TON", "value": "13.2"},
+      "href": "https://fragment.com/gift/fragment-1",
+      "properties": {
+        "Model": "Gold",
+        "Backdrop": "Night"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "listings": [
+      {
+        "listing_id": "portals-1",
+        "gift_name": "Plush Pepe",
+        "price_ton": "11.9",
+        "owner": "EQCportalsSeller",
+        "permalink": "https://portals-market.com/market/plush-pepe/portals-1",
+        "attributes": [
+          {"type": "Model", "value": "Purple", "percent": "2.1"}
+        ]
+      }
+    ]
+  }
+}

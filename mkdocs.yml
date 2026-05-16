@@ -1,0 +1,15 @@
+site_name: tg-gifts-sdk
+site_description: Unified async Python SDK for Telegram Gifts marketplaces
+repo_url: https://github.com/ton-society/grants-and-bounties/issues/1229
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - API Reference: api.md
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
